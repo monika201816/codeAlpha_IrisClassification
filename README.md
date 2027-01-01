@@ -1,0 +1,1 @@
+CodeAlpha Data Science Internship – Task 1: Iris Flower Classification using Python and Random Forest Machine Learning. Includes model training, flower species prediction, accuracy evaluation, and confusion matrix visualization.
